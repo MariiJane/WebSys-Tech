@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #B7A3E3;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.column {
+    background-color: #FF8F8F;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.column h1 {
+    text-align: center;
+    color: white;
+}
+
+.column p {
+    text-align: justify;
+    line-height: 1.6;
+     color: white;
+    
+}
+
